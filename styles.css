@@ -1,5 +1,5 @@
 body {
-    margin: 20px;
+    margin: 40px;
     font-family: "Trebuchet MS", Helvetica, sans-serif;
     background: fefcfb;
 }
@@ -33,6 +33,13 @@ img {
     color: #fefcfb;
     border-bottom: 6px solid #1282a2;
     border-radius: 4px;
+    box-shadow: 2px 2px 8px #0a1128;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+    box-shadow: 4px 4px 16px #0a1128;
 }
 
 .border-blue {
